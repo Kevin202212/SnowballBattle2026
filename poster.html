@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>雪球大作战 2026 · 宣传海报</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:100%; height:100%; background:#060b1a; overflow:hidden; font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif; }
+  .poster { position:relative; width:100vw; height:100vh; overflow:hidden; }
+  .poster img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .shade { position:absolute; inset:0; background:linear-gradient(180deg, rgba(4,9,24,.30) 0%, transparent 26%, transparent 56%, rgba(4,9,24,.72) 84%, rgba(4,9,24,.94) 100%); }
+  .content { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:space-between; padding:5.5vh 4vw 4.5vh; text-align:center; color:#fff; }
+  .top { display:flex; flex-direction:column; align-items:center; gap:1.4vh; }
+  .kicker { padding:.7vh 2.4vw; border:1px solid rgba(255,222,140,.6); border-radius:999px; font-size:1.6vh; letter-spacing:.42em; font-weight:700; color:#ffe9a8; background:rgba(10,26,45,.45); backdrop-filter:blur(4px); }
+  .year { font-size:2.2vh; letter-spacing:.34em; color:#cfe8df; }
+  .spacer { flex:1; }
+  .bottom { display:flex; flex-direction:column; align-items:center; gap:1.8vh; }
+  h1 { font-size:8.2vh; line-height:1; letter-spacing:.08em; font-weight:900; background:linear-gradient(180deg,#fff9df,#ffd76b 52%,#e8a93c); -webkit-background-clip:text; background-clip:text; color:transparent; filter:drop-shadow(0 .8vh 2.4vh rgba(255,180,60,.55)); }
+  .sub { font-size:2.35vh; letter-spacing:.22em; color:#fff2d2; text-shadow:0 2px 12px #000; }
+  .chips { display:flex; gap:1.4vw; flex-wrap:wrap; justify-content:center; margin-top:.6vh; }
+  .chips span { font-size:1.55vh; padding:.8vh 1.5vw; border-radius:999px; color:#e9fff5; border:1px solid rgba(255,255,255,.28); background:rgba(6,40,34,.55); letter-spacing:.08em; }
+  .cta { margin-top:1vh; padding:1.5vh 5vw; border-radius:999px; font-size:2.1vh; font-weight:900; letter-spacing:.18em; color:#2a0a10; background:linear-gradient(180deg,#ffe79a,#ffd76b 45%,#e8a93c); box-shadow:0 8px 30px rgba(255,190,70,.45); text-decoration:none; }
+  .foot { margin-top:.6vh; font-size:1.35vh; letter-spacing:.2em; color:rgba(220,240,232,.68); }
+</style>
+</head>
+<body>
+<div class="poster">
+  <img src="./assets/poster.jpg" alt="圣诞雪夜海报">
+  <div class="shade"></div>
+  <div class="content">
+    <div class="top">
+      <div class="kicker">2026 CHRISTMAS EDITION</div>
+      <div class="year">❄ 圣诞老人・白鹿雪橇・礼物空投 ❄</div>
+    </div>
+    <div class="spacer"></div>
+    <div class="bottom">
+      <h1>雪球大作战</h1>
+      <div class="sub">3D 圣诞雪夜 · 投掷狂欢</div>
+      <div class="chips"><span>极光星空</span><span>连击倍率</span><span>金雪人 +30</span><span>60 秒挑战</span></div>
+      <a class="cta" href="./index.html">立即开玩</a>
+      <div class="foot">SNOWBALL BATTLE 2026 · CODLY</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

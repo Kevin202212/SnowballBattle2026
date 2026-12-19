@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0a1024">
+<meta name="description" content="2026 圣诞 3D 雪球大作战 — 圣诞老人白鹿雪橇空投礼物，梦幻雪夜投掷狂欢">
+<title>雪球大作战 2026 · 圣诞雪夜</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="scene"></canvas>
+  <div id="vignette"></div>
+  <div id="grain"></div>
+
+  <!-- HUD -->
+  <div id="hud" class="hidden">
+    <div class="hud-top">
+      <div class="hud-card score-card">
+        <span class="label">得分 SCORE</span>
+        <span id="score" class="value">0</span>
+      </div>
+      <div class="hud-mid">
+        <div id="combo-card" class="combo-chip">
+          <span id="combo">x1</span><small>连击</small>
+          <div class="combo-track"><i id="combo-fill"></i></div>
+        </div>
+      </div>
+      <div class="hud-card time-card">
+        <span class="label">剩余 TIME</span>
+        <span id="time" class="value">60</span>
+      </div>
+    </div>
+    <div id="stat-chip">命中率 <b id="accuracy">--</b> · 投掷 <b id="throws">0</b></div>
+    <div id="crosshair"><i class="ch-ring"></i><i class="ch-dot"></i><i class="ch-line ch-t"></i><i class="ch-line ch-b"></i><i class="ch-line ch-l"></i><i class="ch-line ch-r"></i></div>
+    <div id="powerup-banner" class="hidden">⭐ 双倍得分 8 秒 ⭐</div>
+    <div id="float-layer"></div>
+    <div class="hud-bottom">
+      <div class="hud-audio">
+        <button id="music-btn" class="icon-btn" aria-label="切换背景音乐">🎵</button>
+        <button id="mute-btn" class="icon-btn" aria-label="切换声音">🔊</button>
+      </div>
+      <div class="hint">按住瞄准 · 松手投掷 · 拖动连发</div>
+      <button id="pause-btn" class="icon-btn" aria-label="暂停游戏">⏸</button>
+    </div>
+    <div id="countdown" class="countdown hidden">3</div>
+    <div id="pause-overlay" class="pause-overlay hidden">
+      <div class="pause-card">
+        <span class="pause-title">⏸ 暂停中</span>
+        <small>雪橇还在天上等你</small>
+        <button id="resume-btn" class="primary-btn small">继续游戏</button>
+        <div class="pause-actions">
+          <button id="pause-restart-btn" class="ghost-btn">重新开始</button>
+          <button id="home-btn" class="ghost-btn">返回首页</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Start -->
+  <div id="start-screen" class="overlay">
+    <div class="card title-card">
+      <div class="poster-strip"><img src="./assets/poster.jpg" alt="圣诞雪夜"><span class="strip-tag">2026 圣诞限定</span></div>
+      <div class="badge">2026 CHRISTMAS EDITION</div>
+      <h1>雪球大作战</h1>
+      <p class="subtitle">❄ 圣诞老人乘白鹿雪橇空投礼物 ❄</p>
+      <div class="how-to">
+        <div class="how-item"><span class="ico">🎯</span><div><b>瞄准</b><small>移动手指 / 鼠标对准目标，准星会变色提示</small></div></div>
+        <div class="how-item"><span class="ico">❄️</span><div><b>投掷</b><small>点击投出雪球，按住可连续投掷</small></div></div>
+        <div class="how-item"><span class="ico">⭐</span><div><b>连击</b><small>连续命中，最高五倍得分</small></div></div>
+      </div>
+      <div class="legend">
+        <span><i class="dot gold"></i>金雪人 +30</span>
+        <span><i class="dot gift"></i>礼物 +15</span>
+        <span><i class="dot coal"></i>煤球 -15</span>
+      </div>
+      <button id="start-btn" class="primary-btn">开始游戏</button>
+      <div class="secondary-actions">
+        <button id="cinematic-btn" class="ghost-btn">🎬 宣传片</button>
+        <button id="poster-btn" class="ghost-btn">🖼 海报</button>
+        <button id="music-btn-start" class="ghost-btn">🎵 音乐</button>
+      </div>
+      <div class="best-line">最佳成绩 <span id="best-start">0</span></div>
+    </div>
+  </div>
+
+  <!-- End -->
+  <div id="end-screen" class="overlay hidden">
+    <div class="card end-card">
+      <div class="badge">ROUND COMPLETE</div>
+      <div id="grade" class="grade">S</div>
+      <h2>雪仗结束！</h2>
+      <div class="result-score"><span id="final-score">0</span><small>分</small></div>
+      <div class="result-row"><span>最高连击</span><b id="final-combo">x1</b></div>
+      <div class="result-row"><span>命中次数</span><b id="final-hits">0</b></div>
+      <div class="result-row"><span>命中率</span><b id="final-accuracy">0%</b></div>
+      <div class="result-row"><span>历史最佳</span><b id="final-best">0</b></div>
+      <div id="new-record" class="new-record hidden">🎉 新纪录！</div>
+      <button id="restart-btn" class="primary-btn">再来一局</button>
+      <div class="secondary-actions">
+        <button id="end-home-btn" class="ghost-btn">返回首页</button>
+        <button id="end-poster-btn" class="ghost-btn">查看海报</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Poster modal -->
+  <div id="poster-modal" class="overlay hidden poster-modal">
+    <button id="poster-close" class="poster-close" aria-label="关闭">✕</button>
+    <div class="poster-view"><img src="./assets/poster.jpg" alt="雪球大作战宣传海报"></div>
+    <a class="ghost-btn poster-link" href="./poster.html" target="_blank">打开完整海报</a>
+  </div>
+
+  <!-- Cinematic -->
+  <div id="cinematic" class="cinematic hidden">
+    <div class="cine-bars top"></div><div class="cine-bars bottom"></div>
+    <div class="cine-copy">
+      <div class="cine-kicker">2026 CHRISTMAS</div>
+      <div class="cine-title">雪球大作战</div>
+      <div class="cine-line" id="cine-line">圣诞老人的雪橇正在穿过极光…</div>
+    </div>
+    <button id="cine-skip" class="cine-skip">跳过 ▶</button>
+  </div>
+
+  <!-- Music panel -->
+  <div id="music-panel" class="overlay hidden music-panel">
+    <div class="music-card">
+      <div class="music-head"><span>🎵 圣诞音乐</span><button id="music-close" aria-label="关闭">✕</button></div>
+      <p>三首圣诞旋律，可自动轮播或手动点选</p>
+      <div id="music-tracks" class="music-tracks"></div>
+      <button id="music-auto" class="ghost-btn">自动切换：开</button>
+      <small>游戏中每 28 秒自动切换下一首</small>
+    </div>
+  </div>
+
+  <!-- Loading -->
+  <div id="loading" class="overlay">
+    <div class="loader">❄</div>
+    <p>正在装扮雪夜…</p>
+  </div>
+</div>
+<script src="./vendor/three.min.js"></script>
+<script src="./assets/audio.js"></script>
+<script src="./game.js"></script>
+</body>
+</html>

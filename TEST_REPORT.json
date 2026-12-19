@@ -1,0 +1,264 @@
+{
+  "generatedAt": "2026-12-19T06:06:20.642Z",
+  "results": [
+    {
+      "round": "场景",
+      "name": "场景对象总数 > 200",
+      "ok": true,
+      "detail": "1207"
+    },
+    {
+      "round": "场景",
+      "name": "场景根节点 > 30",
+      "ok": true,
+      "detail": "169"
+    },
+    {
+      "round": "场景",
+      "name": "雪仗小伙伴 = 6",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "round": "场景",
+      "name": "圣诞树装饰节点 > 80",
+      "ok": true,
+      "detail": "297"
+    },
+    {
+      "round": "场景",
+      "name": "漂浮光点 = 300",
+      "ok": true,
+      "detail": "300"
+    },
+    {
+      "round": "场景",
+      "name": "WebGL 有绘制调用",
+      "ok": true,
+      "detail": "1075"
+    },
+    {
+      "round": "场景",
+      "name": "三角面数 > 5000",
+      "ok": true,
+      "detail": "84916"
+    },
+    {
+      "round": "场景",
+      "name": "雪橇在视锥内",
+      "ok": true,
+      "detail": "-0.86,0.75,0.99"
+    },
+    {
+      "round": "场景",
+      "name": "初始阶段为菜单",
+      "ok": true,
+      "detail": "menu"
+    },
+    {
+      "round": "场景",
+      "name": "核心资源均已加载",
+      "ok": true,
+      "detail": "[object Object]"
+    },
+    {
+      "round": "音乐",
+      "name": "音乐面板可打开",
+      "ok": true,
+      "detail": "true"
+    },
+    {
+      "round": "音乐",
+      "name": "三首曲目齐全",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "round": "音乐",
+      "name": "三首音轨数据嵌入",
+      "ok": true,
+      "detail": "true"
+    },
+    {
+      "round": "音乐",
+      "name": "默认曲目为雪夜序曲",
+      "ok": true,
+      "detail": "雪夜序曲"
+    },
+    {
+      "round": "音乐",
+      "name": "自动切换默认开启",
+      "ok": true,
+      "detail": "自动切换：开"
+    },
+    {
+      "round": "音乐",
+      "name": "手动切换到第三首",
+      "ok": true,
+      "detail": "[object Object]"
+    },
+    {
+      "round": "音乐",
+      "name": "自动切换可关闭",
+      "ok": true,
+      "detail": "自动切换：关"
+    },
+    {
+      "round": "音乐",
+      "name": "音乐面板可关闭",
+      "ok": true,
+      "detail": "true"
+    },
+    {
+      "round": "音乐",
+      "name": "开局播放选中曲目",
+      "ok": true,
+      "detail": "[object Object]"
+    },
+    {
+      "round": "音乐",
+      "name": "三首均循环播放",
+      "ok": true,
+      "detail": "true"
+    },
+    {
+      "round": "音乐",
+      "name": "初始未静音",
+      "ok": true,
+      "detail": "false,false,false"
+    },
+    {
+      "round": "音乐",
+      "name": "游戏内可手动切歌",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "round": "音乐",
+      "name": "静音按钮同步所有曲目",
+      "ok": true,
+      "detail": "[object Object]"
+    },
+    {
+      "round": "音乐",
+      "name": "暂停时音乐停止",
+      "ok": true,
+      "detail": "false"
+    },
+    {
+      "round": "音乐",
+      "name": "继续时音乐恢复",
+      "ok": true,
+      "detail": "true"
+    },
+    {
+      "round": "交互",
+      "name": "倒计时结束后进入游戏",
+      "ok": true,
+      "detail": "[object Object]"
+    },
+    {
+      "round": "交互",
+      "name": "HUD 显示全部核心指标",
+      "ok": true,
+      "detail": "[object Object]"
+    },
+    {
+      "round": "交互",
+      "name": "准星跟随并显示",
+      "ok": true,
+      "detail": "[object Object]"
+    },
+    {
+      "round": "交互",
+      "name": "准星锁定/危险状态生效",
+      "ok": true,
+      "detail": "[object Object]"
+    },
+    {
+      "round": "交互",
+      "name": "投掷计数增加",
+      "ok": true,
+      "detail": "8"
+    },
+    {
+      "round": "交互",
+      "name": "命中统计与得分更新",
+      "ok": true,
+      "detail": "[object Object]"
+    },
+    {
+      "round": "交互",
+      "name": "连击进度条更新",
+      "ok": true,
+      "detail": "33.3333%"
+    },
+    {
+      "round": "交互",
+      "name": "命中率文本更新",
+      "ok": true,
+      "detail": "88%"
+    },
+    {
+      "round": "交互",
+      "name": "暂停菜单显示",
+      "ok": true,
+      "detail": "true"
+    },
+    {
+      "round": "交互",
+      "name": "暂停菜单可关闭",
+      "ok": true,
+      "detail": "true"
+    },
+    {
+      "round": "交互",
+      "name": "结算页显示",
+      "ok": true,
+      "detail": "[object Object]"
+    },
+    {
+      "round": "交互",
+      "name": "结算评级与命中率有效",
+      "ok": true,
+      "detail": "[object Object]"
+    },
+    {
+      "round": "交互",
+      "name": "结算页可查看海报",
+      "ok": true,
+      "detail": "true"
+    },
+    {
+      "round": "交互",
+      "name": "再来一局重置状态",
+      "ok": true,
+      "detail": "true"
+    },
+    {
+      "round": "交互",
+      "name": "暂停菜单可返回首页",
+      "ok": true,
+      "detail": "true"
+    },
+    {
+      "round": "交互",
+      "name": "宣传片可播放",
+      "ok": true,
+      "detail": "true"
+    },
+    {
+      "round": "交互",
+      "name": "宣传片可跳过",
+      "ok": true,
+      "detail": "true"
+    },
+    {
+      "round": "总计",
+      "name": "运行期无 JS 错误",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "errors": []
+}
